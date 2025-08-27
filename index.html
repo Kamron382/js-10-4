@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #div{
+           display: block;
+        }
+        .box{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            height: 500px;
+        }
+        span{
+            cursor: pointer;
+        }
+        .bir{
+            background-color: green;
+            display: block;
+        }
+        .ikki{
+            background-color: orange;
+            display: block;
+        }   
+        .uch{
+            background-color: red;
+            display: block;
+        }
+     </style>
+</head>
+<body>
+    
+    <div id="div"></div>
+    <div class="box">
+    <button onclick="message('Well done!','bir')">succes</button>
+    <button onclick="message('Warning!','ikki')">warning</button>
+    <button onclick="message('Oh snap! <br>Change a few things up   submitting again.','uch')">error</button>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
